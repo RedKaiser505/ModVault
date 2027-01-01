@@ -1,0 +1,6 @@
+{
+  "name": "ModVault",
+  "description": "Fast, clean download hub for modified Android apps, games, and cross-platform software with dark mode, easy categorization, and an admin management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
